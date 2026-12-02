@@ -1,0 +1,706 @@
+> Navigating to docker directory and resetting containers...
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.41kB done
+#1 DONE 0.0s
+
+#2 [provision internal] load build definition from Dockerfile
+#2 transferring dockerfile: 581B done
+#2 DONE 0.0s
+
+#3 [provision internal] load metadata for docker.io/library/debian:trixie-slim
+#3 DONE 0.6s
+
+#4 [cartridge internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [console 1/7] FROM docker.io/library/debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2
+#5 resolve docker.io/library/debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2 0.0s done
+#5 DONE 0.0s
+
+#6 [cartridge internal] load build context
+#6 transferring context: 688B done
+#6 DONE 0.0s
+
+#7 [console 2/7] RUN apt-get update  && apt-get install -y --no-install-recommends       python3 python3-nacl python3-cryptography python3-cbor2       python3-pytest sqlite3  && rm -rf /var/lib/apt/lists/*
+#7 CACHED
+
+#8 [console 5/7] COPY tests /opt/acme/tests
+#8 CACHED
+
+#9 [console 3/7] COPY acme  /opt/acme/acme
+#9 CACHED
+
+#10 [console 4/7] COPY bin   /opt/acme/bin
+#10 CACHED
+
+#11 [console 6/7] RUN chmod 755 /opt/acme/bin/* && mkdir -p /srv
+#11 CACHED
+
+#12 [console 7/7] WORKDIR /opt/acme
+#12 CACHED
+
+#13 [issuer] exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:87d6e9dff501982de1a6fa0f1b978168c3b5d14e1fbf6329ce63f10e8c1fc11c done
+#13 exporting config sha256:edacfc2d4359e6debf776dd0f2a730461daf7e054b926b8fe428c03daf487fda done
+#13 exporting attestation manifest sha256:c81acffe7354a4f3227954ada135c3d7aee7c1bf6595979a91129b917854a935 0.0s done
+#13 exporting manifest list sha256:88fa0a236e8bcf34e350cd6277c56edd06bac79632765c21cf38981f97d25e61 0.0s done
+#13 naming to docker.io/library/acme-phase0:latest 0.0s done
+#13 unpacking to docker.io/library/acme-phase0:latest 0.0s done
+#13 DONE 0.1s
+
+#14 [provision] exporting to image
+#14 exporting layers done
+#14 exporting manifest sha256:fbdcd78c6ea47c4b87e259d0626c097281ed6e884ef12189dc755d2132129b50 done
+#14 exporting config sha256:5044ece6aab0a26439559bc1b43e0f160539654d9fa00fc6d893d2a2e7a73f93 0.0s done
+#14 exporting attestation manifest sha256:6afd9d7b8b739ae23e79d622c6f5f5da08412e87293558d942fe97eeb5e69a33 0.0s done
+#14 exporting manifest list sha256:1749bb67738a78d7af45613868f4036a44d5e6c3483ee7ac7fa0f8aa92751281 0.0s done
+#14 naming to docker.io/library/acme-phase0:latest done
+#14 unpacking to docker.io/library/acme-phase0:latest done
+#14 DONE 0.1s
+
+#15 [console] exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:eded8befde8a46c44979758ea1a14b1aadda604f0de018ee95981aa707098afd done
+#15 exporting config sha256:bf58e162ecec8b7bb9ddccfbb3464d0be485722ede5e0e1662336e01608826f4 0.0s done
+#15 exporting attestation manifest sha256:f53a34c3f9a6f150d6e86de06e346450a85b71f1e3e70d38a85cf3b07405b1c4 0.0s done
+#15 exporting manifest list sha256:b2ac2b8d12fc1dc4692fb7007b827cb006dae70c7a6fd8190b3b2844eef57c43 0.0s done
+#15 naming to docker.io/library/acme-phase0:latest done
+#15 unpacking to docker.io/library/acme-phase0:latest done
+#15 DONE 0.1s
+
+#16 [cartridge] exporting to image
+#16 exporting layers done
+#16 exporting manifest sha256:987416723318032723bdfdfdfc5c3922713e087e8d92d3cc85a6e385557e5ffb done
+#16 exporting config sha256:6698fd03ec4e4f826954b332c161499280c3f5573d328c36a6ca005192dffdaf 0.0s done
+#16 exporting attestation manifest sha256:c5bb70d535629a7a5e09ecdd15eea86b92188803b624e4b65d705a1935107147 0.0s done
+#16 exporting manifest list sha256:809b18af2bc69827ce24956ee68dd35170c05d1831e3501f93bccc58e85f8e4d 0.0s done
+#16 naming to docker.io/library/acme-phase0:latest done
+#16 unpacking to docker.io/library/acme-phase0:latest done
+#16 DONE 0.1s
+
+#17 [server] exporting to image
+#17 exporting layers done
+#17 exporting manifest sha256:b9dd8df8bdbbba608c8442740170e142ce8a5177f2bdf242db89fa5506178634 done
+#17 exporting config sha256:cfca1e870ae8caf542a85a52868ddabfeb3364255069822981a594414eeec2cb 0.0s done
+#17 exporting attestation manifest sha256:82686ce5d73cf73688d0950ba028af08cb9040dea62649a7264e923a0240c490 0.0s done
+#17 exporting manifest list sha256:759549f34144c7e3eb5c0c6c538afb80f727a85488c8a4bd64aeca01ec67081b 0.0s done
+#17 naming to docker.io/library/acme-phase0:latest done
+#17 unpacking to docker.io/library/acme-phase0:latest done
+#17 DONE 0.2s
+
+#18 [issuer] resolving provenance for metadata file
+#18 DONE 0.1s
+
+#19 [provision] resolving provenance for metadata file
+#19 DONE 0.1s
+
+#20 [cartridge] resolving provenance for metadata file
+#20 DONE 0.0s
+
+#21 [console] resolving provenance for metadata file
+#21 DONE 0.0s
+
+#22 [server] resolving provenance for metadata file
+#22 DONE 0.0s
+> Initializing ACME issuer keys...
+Root created: /var/lib/acme-issuer/root/root.cert
+ type        certificate
+ bytes       168
+ serial      0f4f96342c788e992955477c367f452c
+ role        root
+ model       ACME-ROOT
+ sign_pk     1d5a13a1d21dfe508f2df12453237980579e754b3fcead33d2469ae685532f6b
+ not_before  2026-11-20 05:22:27Z
+ not_after   2046-11-15 05:22:27Z
+ issuer      0f4f96342c788e992955477c367f452c
+Update key created: UPDATE-PRIMARY
+ type        certificate
+ bytes       173
+ serial      611a5fe9f0833a3b6e22372cc52c2f0d
+ role        update
+ model       UPDATE-PRIMARY
+ sign_pk     b7a288a769476dab0681966220040b6779414340fa9f2e18ccc5f4cc62afb5ef
+ not_before  2026-11-20 05:22:27Z
+ not_after   2036-11-17 05:22:27Z
+ issuer      0f4f96342c788e992955477c367f452c
+Update key created: UPDATE-BACKUP
+ type        certificate
+ bytes       172
+ serial      5a15ba056b0487618d94690a14294cfa
+ role        update
+ model       UPDATE-BACKUP
+ sign_pk     778bcadb477f1184e3943889f4cff82ecd6904911cc791c2b8d3a5869919e118
+ not_before  2026-11-20 05:22:27Z
+ not_after   2036-11-17 05:22:27Z
+ issuer      0f4f96342c788e992955477c367f452c
+> Provisioning devices...
+
+== Issuer -> station: public certificates
+/srv/public/root.cert
+/srv/public/update-primary.cert
+/srv/public/update-backup.cert
+trust anchor 0f4f96342c788e992955477c367f452c installed
+
+== Device acme-server generates its own keys (0.3)
+serial 9985366354fa65a2bdd5d8e7dcd908be
+serial=9985366354fa65a2bdd5d8e7dcd908be
+
+== Station -> issuer: signing requests (0.4)
+1 request(s) exported
+SIGNED   9985366354fa65a2bdd5d8e7dcd908be.csr: server SERVER-1 9985366354fa65a2bdd5d8e7dcd908be
+1 signed, 0 rejected
+
+== Issuer -> station: certificates
+VERIFIED 9985366354fa65a2bdd5d8e7dcd908be
+
+== Station -> device acme-server: image assembly (0.5)
+exported certificates to /srv/out
+installed serial=9985366354fa65a2bdd5d8e7dcd908be role=server
+
+== Registration on the server (0.6)
+new    9985366354fa65a2bdd5d8e7dcd908be.cert
+new    update-backup.cert
+new    update-primary.cert
+
+== Device acme-console generates its own keys (0.3)
+serial e5c5cf51e30ed0094c509881cc42d08e
+serial=e5c5cf51e30ed0094c509881cc42d08e
+
+== Station -> issuer: signing requests (0.4)
+1 request(s) exported
+SIGNED   e5c5cf51e30ed0094c509881cc42d08e.csr: console CONSOLE-X1 e5c5cf51e30ed0094c509881cc42d08e
+1 signed, 0 rejected
+
+== Issuer -> station: certificates
+VERIFIED e5c5cf51e30ed0094c509881cc42d08e
+
+== Station -> device acme-console: image assembly (0.5)
+exported certificates to /srv/out
+installed serial=e5c5cf51e30ed0094c509881cc42d08e role=console
+
+== Registration on the server (0.6)
+new    e5c5cf51e30ed0094c509881cc42d08e.cert
+known  update-backup.cert
+known  update-primary.cert
+
+== Station generates the cartridge keys (0.3)
+serial 3fe0012bba108f801f91800a18432117
+
+== Station -> issuer: signing requests (0.4)
+1 request(s) exported
+SIGNED   3fe0012bba108f801f91800a18432117.csr: cartridge CART-A1 3fe0012bba108f801f91800a18432117
+1 signed, 0 rejected
+
+== Issuer -> station: certificates
+VERIFIED 3fe0012bba108f801f91800a18432117
+
+== Station -> device acme-cartridge: image assembly (0.5)
+exported cartridge image to /srv/out
+installed serial=3fe0012bba108f801f91800a18432117 role=cartridge
+
+== Station erases its copy of the cartridge keys
+station copy of 3fe0012bba108f801f91800a18432117 erased: device.secret, sign.key.enc, enc.key.enc, role, request.csr, root.cert, device.cert, update-primary.cert, update-backup.cert
+
+== Registration on the server (0.6)
+new    3fe0012bba108f801f91800a18432117.cert
+known  update-backup.cert
+known  update-primary.cert
+> Running Phase 0 validations...
+
+======================================================================
+Section 1: Design Attributes
+
+----------------------
+>> One Trust Anchor (Offline)
+----------------------
+> Should print 'lo':
+lo
+> Print the network status of each container:
+acme-issuer: none
+acme-provision: none
+acme-server: acme-net
+acme-console: acme-net
+acme-cartridge: none
+> One root cert eberywhere, all hashes should look identical:
+e45313d4f23127bce610d48a2bd1c20240c8f371d358e8994db9f3414eae4bfc  /var/lib/acme-issuer/root/root.cert
+e45313d4f23127bce610d48a2bd1c20240c8f371d358e8994db9f3414eae4bfc  /var/lib/acme-station/trust/root.cert
+e45313d4f23127bce610d48a2bd1c20240c8f371d358e8994db9f3414eae4bfc  /var/lib/acme-device/root.cert
+e45313d4f23127bce610d48a2bd1c20240c8f371d358e8994db9f3414eae4bfc  /var/lib/acme-device/root.cert
+e45313d4f23127bce610d48a2bd1c20240c8f371d358e8994db9f3414eae4bfc  /var/lib/acme-device/root.cert
+> The root PK exists only in the issuer:
+acme-provision: 0 root.key files
+acme-server: 0 root.key files
+acme-console: 0 root.key files
+acme-cartridge: 0 root.key files
+> Self-signed, role is root and the issuer serial equals its own serial:
+/var/lib/acme-issuer/root/root.cert
+ type        certificate
+ bytes       168
+ serial      0f4f96342c788e992955477c367f452c
+ role        root
+ model       ACME-ROOT
+ sign_pk     1d5a13a1d21dfe508f2df12453237980579e754b3fcead33d2469ae685532f6b
+ not_before  2026-11-20 05:22:27Z
+ not_after   2046-11-15 05:22:27Z
+ issuer      0f4f96342c788e992955477c367f452c
+
+----------------------
+>> Per-Device Identities
+----------------------
+> Print out identites. All have a different serial and PK (Note: Phase 0 does not revocation yet so the status column in the reg are for later:
+== acme-server
+ serial      9985366354fa65a2bdd5d8e7dcd908be
+ role        server
+ sign_pk     76a81c9ed9697ab6b25a1cedc5e46459ad27d22675068d1725781a4a792c0e68
+== acme-console
+ serial      e5c5cf51e30ed0094c509881cc42d08e
+ role        console
+ sign_pk     8cce9acd3396b618b6c60ab5e4bd49c619416a8f5c5a122b340b166df18dddc8
+== acme-cartridge
+ serial      3fe0012bba108f801f91800a18432117
+ role        cartridge
+ sign_pk     9c10e1554ae47f05d76147b18be3bbc5ec73051451e2d03a64fa05c443db65b0
+accepted: 9985366354fa65a2bdd5d8e7dcd908be
+revoked -> revoked
+
+----------------------
+>> Roles
+----------------------
+CARTRIDGE accepted
+CONSOLE rejected: wrong_role: Expect CONSOLE, got CARTRIDGE
+SERVER rejected: wrong_role: Expect SERVER, got CARTRIDGE
+refused: wrong_role: Role cannot be requested
+
+----------------------
+>> Key Separation
+----------------------
+> Console, two SK; Server and Cartridge, one SK:
+== acme-console
+enc.key.enc
+sign.key.enc
+update-backup.cert
+update-primary.cert
+== acme-server
+sign.key.enc
+== acme-cartridge
+sign.key.enc
+ sign_pk     8cce9acd3396b618b6c60ab5e4bd49c619416a8f5c5a122b340b166df18dddc8
+ enc_pk      60cd022602d976d8adc4a768870fa3edb94466ffc80d79fe38882b082e2d1464
+  private keys  unlocked, match certificate (sign+enc)
+  update certs  2
+> Update keys live apart from the issueing key, with diff PK:
+/var/lib/acme-issuer/root:
+total 8
+-rw------- 1 root root 168 Nov 20 05:22 root.cert
+-rw------- 1 root root  32 Nov 20 05:22 root.key
+
+/var/lib/acme-issuer/update:
+total 16
+-rw------- 1 root root 172 Nov 20 05:22 backup.cert
+-rw------- 1 root root  32 Nov 20 05:22 backup.key
+-rw------- 1 root root 173 Nov 20 05:22 primary.cert
+-rw------- 1 root root  32 Nov 20 05:22 primary.key
+ model       ACME-ROOT
+ sign_pk     1d5a13a1d21dfe508f2df12453237980579e754b3fcead33d2469ae685532f6b
+ model       UPDATE-PRIMARY
+ sign_pk     b7a288a769476dab0681966220040b6779414340fa9f2e18ccc5f4cc62afb5ef
+
+----------------------
+>> Software Key Storage (AES-256-GCM)
+----------------------
+> Software Storage keys (file is 60-bytes: 12-byte nonce, 32-byte key encrypt, and 16-byte GCM tag):
+total 20
+-rw-r--r-- 1 root root 166 Nov 20 05:22 device.cert
+-rw------- 1 root root  32 Nov 20 05:22 device.secret
+-rw-r--r-- 1 root root  10 Nov 20 05:22 role
+-rw-r--r-- 1 root root 168 Nov 20 05:22 root.cert
+-rw------- 1 root root  60 Nov 20 05:22 sign.key.enc
+60 /var/lib/acme-device/sign.key.enc
+ a2 57 c9 08 d7 94 87 c6 f9 e2 30 d9 56 7d d8 4f
+ 5a 73 42 ab 69 c5 73 8b 21 99 21 14 9c 74 0b e8
+ 77 c0 5c d7 19 de 6b 28 75 9c 29 d7 b9 c8 34 d3
+ b6 32 7e 43 6f f1 29 f0 43 fd 1f 38
+  private keys  unlocked, match certificate (sign)
+> Tamper test (copy of /tmp/img):
+state: provisioned
+> KEK Recompute Check (Obfuscation, not protection), recomputing the KEK from files already on the device and prints whether it matches:
+recovered key matches certificate: True
+
+----------------------
+>> Compact Certificate Format
+----------------------
+/var/lib/acme-issuer/root/root.cert
+ type        certificate
+ bytes       168
+ serial      0f4f96342c788e992955477c367f452c
+ role        root
+ model       ACME-ROOT
+ sign_pk     1d5a13a1d21dfe508f2df12453237980579e754b3fcead33d2469ae685532f6b
+ not_before  2026-11-20 05:22:27Z
+ not_after   2046-11-15 05:22:27Z
+ issuer      0f4f96342c788e992955477c367f452c
+total bytes: 166  signature bytes: 64
+1 1
+2 3fe0012bba108f801f91800a18432117
+3 3
+4 CART-A1
+5 9c10e1554ae47f05d76147b18be3bbc5ec73051451e2d03a64fa05c443db65b0
+7 1795152153
+8 2110512153
+9 0f4f96342c788e992955477c367f452c
+> keys 1 to 9 are version, serial, role, model, signing key, validity (7 and 8), and issuer; key 6 is the console-only encryption key. The whole certificate is well under the 512-byte limit. The parser is strict:
+trailing byte -> malformed: non-deterministic CBOR or trailing data
+truncated -> malformed: Not valid CBOR
+
+----------------------
+>> Modern Small Algorithms (Ed25519 and X25519)
+----------------------
+sign_pk 32 sig 64 dh_pk 32 bytes
+X25519 both sides agree: True
+Ed25519 good/tampered: True False
+libsodium binding 1.5.0 / cryptography 43.0.0
+
+----------------------
+>> Device Registry
+----------------------
+> Only accepts certs that are ACME signed (Five rows: server, console, cartridge, two update keys; all active and the junk cert is REJECTED):
+5a15ba056b0487618d94690a14294cfa  update    UPDATE-BACKUP    active   2026-11-20 05:22:30Z
+611a5fe9f0833a3b6e22372cc52c2f0d  update    UPDATE-PRIMARY   active   2026-11-20 05:22:30Z
+9985366354fa65a2bdd5d8e7dcd908be  server    SERVER-1         active   2026-11-20 05:22:30Z
+e5c5cf51e30ed0094c509881cc42d08e  console   CONSOLE-X1       active   2026-11-20 05:22:32Z
+3fe0012bba108f801f91800a18432117  cartridge CART-A1          active   2026-11-20 05:22:34Z
+serial                            role       model           status
+--------------------------------  ---------  --------------  ------
+9985366354fa65a2bdd5d8e7dcd908be  server     SERVER-1        active
+5a15ba056b0487618d94690a14294cfa  update     UPDATE-BACKUP   active
+611a5fe9f0833a3b6e22372cc52c2f0d  update     UPDATE-PRIMARY  active
+e5c5cf51e30ed0094c509881cc42d08e  console    CONSOLE-X1      active
+3fe0012bba108f801f91800a18432117  cartridge  CART-A1         active
+CREATE TABLE devices (
+    serial        TEXT PRIMARY KEY CHECK (length(serial) = 32),
+    role          TEXT NOT NULL CHECK (role IN
+                      ('server','console','cartridge','update')),
+    model         TEXT NOT NULL,
+    status        TEXT NOT NULL DEFAULT 'active' CHECK (status IN
+                      ('active','revoked')),
+    cert_sha256   TEXT NOT NULL,
+    not_before    INTEGER NOT NULL,
+    not_after     INTEGER NOT NULL,
+    registered_at INTEGER NOT NULL,
+    updated_at    INTEGER NOT NULL
+);
+exit=1
+
+======================================================================
+Section 2: Protocols
+
+----------------------
+>> Root Generation and Update Keys (Offline)
+----------------------
+> One root line, two update lines:
+0f4f96342c788e992955477c367f452c  root      ACME-ROOT
+611a5fe9f0833a3b6e22372cc52c2f0d  update    UPDATE-PRIMARY
+5a15ba056b0487618d94690a14294cfa  update    UPDATE-BACKUP
+9985366354fa65a2bdd5d8e7dcd908be  server    SERVER-1
+e5c5cf51e30ed0094c509881cc42d08e  console   CONSOLE-X1
+3fe0012bba108f801f91800a18432117  cartridge CART-A1
+/var/lib/acme-issuer/root:
+total 8
+-rw------- 1 root root 168 Nov 20 05:22 root.cert
+-rw------- 1 root root  32 Nov 20 05:22 root.key
+
+/var/lib/acme-issuer/update:
+total 16
+-rw------- 1 root root 172 Nov 20 05:22 backup.cert
+-rw------- 1 root root  32 Nov 20 05:22 backup.key
+-rw------- 1 root root 173 Nov 20 05:22 primary.cert
+-rw------- 1 root root  32 Nov 20 05:22 primary.key
+> Refuse to overwrite:
+exit=2
+> Same:
+exit=2
+> Air-gap guard check via throwawy container (Refuses before generating anything):
+exit=2
+
+----------------------
+>> Device Key Generation (Scratch Image)
+----------------------
+> Use a scratch image so the real console is untouched. The device generates its own keys, and status says 'state:pending'. The request holds public data and the proof of possession; show labels it 'type: request':
+serial=8a59c2d6d5432bf689e987bb4e0d74c0
+total 20
+-rw------- 1 root root  32 Nov 20 05:22 device.secret
+-rw------- 1 root root  60 Nov 20 05:22 enc.key.enc
+-rw-r--r-- 1 root root 176 Nov 20 05:22 request.csr
+-rw-r--r-- 1 root root   8 Nov 20 05:22 role
+-rw------- 1 root root  60 Nov 20 05:22 sign.key.enc
+state: pending
+/tmp/demo-out/request.csr
+ type        request
+ bytes       176
+ serial      8a59c2d6d5432bf689e987bb4e0d74c0
+ role        console
+ model       DEMO-CONSOLE
+ sign_pk     4cb420ad4400e8ce242f1412f2c6592054e6826ee36be604bc0c028fd4a77a7c
+ enc_pk      6f2aa4ca29ce5a847e79dede177b9e8cac9e7f5f988a367c9a18e0ccb7cfc467
+
+----------------------
+>> Cert Issuance & Duplicate Rejection
+----------------------
+> Leave a DEMO-CONSOLE entry in the issuer's append-only log, which is harmless and identifiable:
+SIGNED   demo.csr: console DEMO-CONSOLE 8a59c2d6d5432bf689e987bb4e0d74c0
+1 signed, 0 rejected
+/srv/demo-out/8a59c2d6d5432bf689e987bb4e0d74c0.cert
+ type        certificate
+ bytes       206
+ serial      8a59c2d6d5432bf689e987bb4e0d74c0
+ role        console
+ model       DEMO-CONSOLE
+ sign_pk     4cb420ad4400e8ce242f1412f2c6592054e6826ee36be604bc0c028fd4a77a7c
+ enc_pk      6f2aa4ca29ce5a847e79dede177b9e8cac9e7f5f988a367c9a18e0ccb7cfc467
+ not_before  2026-11-20 05:22:39Z
+ not_after   2036-11-17 05:22:39Z
+ issuer      0f4f96342c788e992955477c367f452c
+0 signed, 1 rejected
+exit=1
+> Cleaning up demo CSR/Cert files:
+
+----------------------
+>> Image Assembly and Registration (Re-provisioning Cartridge)
+----------------------
+> Runs the whole flow with a heading per step, erase the cartridge and provision it again:
+erased: device.secret, sign.key.enc, enc.key.enc, role, request.csr, root.cert, device.cert, update-primary.cert, update-backup.cert
+
+== Station generates the cartridge keys (0.3)
+serial a6243577ce642ae77e64800511f5b835
+
+== Station -> issuer: signing requests (0.4)
+1 request(s) exported
+SIGNED   a6243577ce642ae77e64800511f5b835.csr: cartridge CART-DEMO a6243577ce642ae77e64800511f5b835
+1 signed, 0 rejected
+
+== Issuer -> station: certificates
+VERIFIED a6243577ce642ae77e64800511f5b835
+
+== Station -> device acme-cartridge: image assembly (0.5)
+exported cartridge image to /srv/out
+installed serial=a6243577ce642ae77e64800511f5b835 role=cartridge
+
+== Station erases its copy of the cartridge keys
+station copy of a6243577ce642ae77e64800511f5b835 erased: device.secret, sign.key.enc, enc.key.enc, role, request.csr, root.cert, device.cert, update-primary.cert, update-backup.cert
+
+== Registration on the server (0.6)
+new    a6243577ce642ae77e64800511f5b835.cert
+known  update-backup.cert
+known  update-primary.cert
+> Station generates keys, issuer signs, station verifies, image assembly, station erasing its copy, and registration:
+> Image contents:
+total 20
+-rw-r--r-- 1 root root 168 Nov 20 05:22 device.cert
+-rw------- 1 root root  32 Nov 20 05:22 device.secret
+-rw-r--r-- 1 root root  10 Nov 20 05:22 role
+-rw-r--r-- 1 root root 168 Nov 20 05:22 root.cert
+-rw------- 1 root root  60 Nov 20 05:22 sign.key.enc
+> Comapre, console has more:
+total 32
+-rw-r--r-- 1 root root 204 Nov 20 05:22 device.cert
+-rw------- 1 root root  32 Nov 20 05:22 device.secret
+-rw------- 1 root root  60 Nov 20 05:22 enc.key.enc
+-rw-r--r-- 1 root root   8 Nov 20 05:22 role
+-rw-r--r-- 1 root root 168 Nov 20 05:22 root.cert
+-rw------- 1 root root  60 Nov 20 05:22 sign.key.enc
+-rw-r--r-- 1 root root 172 Nov 20 05:22 update-backup.cert
+-rw-r--r-- 1 root root 173 Nov 20 05:22 update-primary.cert
+> No 'keys held':
+issued   3fe0012bba108f801f91800a18432117
+issued   9985366354fa65a2bdd5d8e7dcd908be
+issued   a6243577ce642ae77e64800511f5b835
+issued   e5c5cf51e30ed0094c509881cc42d08e
+> Empty:
+> New cartridge row:
+5a15ba056b0487618d94690a14294cfa  update    UPDATE-BACKUP    active   2026-11-20 05:22:30Z
+611a5fe9f0833a3b6e22372cc52c2f0d  update    UPDATE-PRIMARY   active   2026-11-20 05:22:30Z
+9985366354fa65a2bdd5d8e7dcd908be  server    SERVER-1         active   2026-11-20 05:22:30Z
+e5c5cf51e30ed0094c509881cc42d08e  console   CONSOLE-X1       active   2026-11-20 05:22:32Z
+3fe0012bba108f801f91800a18432117  cartridge CART-A1          active   2026-11-20 05:22:34Z
+a6243577ce642ae77e64800511f5b835  cartridge CART-DEMO        active   2026-11-20 05:22:41Z
+> Prints 'known':
+known  a6243577ce642ae77e64800511f5b835.cert
+known  update-backup.cert
+known  update-primary.cert
+
+======================================================================
+Section 3: Implementations
+
+----------------------
+>> Implementation & Code Checks
+----------------------
+> Pinned Crypto Library; lists only 'crypto.py'. Every other file calls its functions:
+/opt/acme/acme/crypto.py
+> Defined Cert Format, Shows the format header:
+# Name: cert.py
+# Nodes: ALL (/opt/acme/acme/)
+# Purpose: Creates a compact certificate format for all nodes
+# Notes:
+#   - X NOT BEFORE and X NOT AFTER is describing the validity periodd during cert is active
+#   - Following the wire format for CBOR
+#   - cert = [ tbs : bstr, sig : bstr(64) ]
+#   - sig  = Ed25519(issuer_sk, "ACME-CERT-v1" || tbs)
+#   - tbs  = CBOR map, integer keys, with 9 identity fields.
+#   - The signatire will cover the same bytes tbs as recived to prevent the need for verification re-encoding.
+#   - verify_cert() will be the only way to turn bytes into a cert for a peer (checking signer, role, validatity, and possible revocation status)
+# ===================================================================
+# Libraries:
+
+import time
+import cbor2
+from . import crypto
+from dataclasses import dataclass
+from enum import IntEnum
+from typing import Callable, Optional
+> Offline Issuer Tool, the console's 'update certs 2' from status:
+usage: acme-issuer [-h] [--home HOME] [--allow-network]
+                   {init-root,init-update-keys,sign,export-public,show,list} ...
+
+Offline ACME certificate issuer
+
+positional arguments:
+  {init-root,init-update-keys,sign,export-public,show,list}
+    init-root           0.1 generate and self-sign Cert_ACME
+    init-update-keys    0.2 generate primary and backup update keys
+    sign                0.4 sign every *.csr in INBOX
+    export-public       copy root and update certificates to DEST
+    show                decode a certificate or request
+    list                list every certificate issued
+
+options:
+  -h, --help            show this help message and exit
+  --home HOME
+  --allow-network       development only: run with a network interface
+  private keys  unlocked, match certificate (sign+enc)
+  update certs  2
+> Provisioning usage and status:
+Usage: ./provision.sh COMMAND [MODEL]
+
+  trust                 give the station Cert_ACME + update certs
+  server    MODEL       provision the server      (do this first)
+  console   MODEL       provision the console
+  cartridge MODEL       provision the cartridge
+  status                show every device and the registry
+
+Override container names with ISSUER=, STATION=, SERVER=, CONSOLE=, CARTRIDGE=.
+Ignore network air-gap by adding: ISSUER_FLAGS=--allow-network
+
+== Device acme-server
+state: provisioned
+ type        certificate
+ bytes       167
+ serial      9985366354fa65a2bdd5d8e7dcd908be
+ role        server
+ model       SERVER-1
+ sign_pk     76a81c9ed9697ab6b25a1cedc5e46459ad27d22675068d1725781a4a792c0e68
+ not_before  2026-11-20 05:22:28Z
+ not_after   2036-11-17 05:22:28Z
+ issuer      0f4f96342c788e992955477c367f452c
+  trust anchor  0f4f96342c788e992955477c367f452c
+  private keys  unlocked, match certificate (sign)
+  update certs  0
+
+== Device acme-console
+state: provisioned
+ type        certificate
+ bytes       204
+ serial      e5c5cf51e30ed0094c509881cc42d08e
+ role        console
+ model       CONSOLE-X1
+ sign_pk     8cce9acd3396b618b6c60ab5e4bd49c619416a8f5c5a122b340b166df18dddc8
+ enc_pk      60cd022602d976d8adc4a768870fa3edb94466ffc80d79fe38882b082e2d1464
+ not_before  2026-11-20 05:22:31Z
+ not_after   2036-11-17 05:22:31Z
+ issuer      0f4f96342c788e992955477c367f452c
+  trust anchor  0f4f96342c788e992955477c367f452c
+  private keys  unlocked, match certificate (sign+enc)
+  update certs  2
+
+== Device acme-cartridge
+state: provisioned
+ type        certificate
+ bytes       168
+ serial      a6243577ce642ae77e64800511f5b835
+ role        cartridge
+ model       CART-DEMO
+ sign_pk     0c4bf16322ccb3f5a716e4a367c059cfcf640ea689e412dd7a177aa5c30f95f9
+ not_before  2026-11-20 05:22:40Z
+ not_after   2036-11-17 05:22:40Z
+ issuer      0f4f96342c788e992955477c367f452c
+  trust anchor  0f4f96342c788e992955477c367f452c
+  private keys  unlocked, match certificate (sign)
+  update certs  0
+
+== Station
+issued   3fe0012bba108f801f91800a18432117
+issued   9985366354fa65a2bdd5d8e7dcd908be
+issued   a6243577ce642ae77e64800511f5b835
+issued   e5c5cf51e30ed0094c509881cc42d08e
+
+== Registry
+5a15ba056b0487618d94690a14294cfa  update    UPDATE-BACKUP    active   2026-11-20 05:22:30Z
+611a5fe9f0833a3b6e22372cc52c2f0d  update    UPDATE-PRIMARY   active   2026-11-20 05:22:30Z
+9985366354fa65a2bdd5d8e7dcd908be  server    SERVER-1         active   2026-11-20 05:22:30Z
+e5c5cf51e30ed0094c509881cc42d08e  console   CONSOLE-X1       active   2026-11-20 05:22:32Z
+3fe0012bba108f801f91800a18432117  cartridge CART-A1          active   2026-11-20 05:22:34Z
+a6243577ce642ae77e64800511f5b835  cartridge CART-DEMO        active   2026-11-20 05:22:41Z
+
+----------------------
+>> Unit-Tested Trust Checks
+----------------------
+........................................................................ [ 72%]
+............................                                             [100%]
+100 passed in 0.83s
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-8.3.5, pluggy-1.5.0 -- /usr/bin/python3
+rootdir: /opt/acme
+collecting ... collected 56 items / 18 deselected / 38 selected
+
+tests/test_cert.py::test_wrong_signer PASSED                             [  2%]
+tests/test_cert.py::test_wrong_role[3-2] PASSED                          [  5%]
+tests/test_cert.py::test_wrong_role[3-1] PASSED                          [  7%]
+tests/test_cert.py::test_wrong_role[2-1] PASSED                          [ 10%]
+tests/test_cert.py::test_wrong_role[1-4] PASSED                          [ 13%]
+tests/test_cert.py::test_wrong_role[4-2] PASSED                          [ 15%]
+tests/test_cert.py::test_expired PASSED                                  [ 18%]
+tests/test_cert.py::test_not_yet_valid PASSED                            [ 21%]
+tests/test_cert.py::test_revoked PASSED                                  [ 23%]
+tests/test_cert.py::test_garbage[] PASSED                                [ 26%]
+tests/test_cert.py::test_garbage[\x00] PASSED                            [ 28%]
+tests/test_cert.py::test_garbage[not cbor at all] PASSED                 [ 31%]
+tests/test_cert.py::test_garbage[\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff] PASSED [ 34%]
+tests/test_cert.py::test_garbage[\x82@] PASSED                           [ 36%]
+tests/test_cert.py::test_garbage[AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA] PASSED [ 39%]
+tests/test_cert.py::test_correctly_signed_but_malformed[unknown_field] PASSED [ 42%]
+tests/test_cert.py::test_correctly_signed_but_malformed[text_key] PASSED [ 44%]
+tests/test_cert.py::test_correctly_signed_but_malformed[missing_serial] PASSED [ 47%]
+tests/test_cert.py::test_correctly_signed_but_malformed[missing_role] PASSED [ 50%]
+tests/test_cert.py::test_correctly_signed_but_malformed[missing_validity] PASSED [ 52%]
+tests/test_cert.py::test_correctly_signed_but_malformed[bad_version] PASSED [ 55%]
+tests/test_cert.py::test_correctly_signed_but_malformed[short_serial] PASSED [ 57%]
+tests/test_cert.py::test_correctly_signed_but_malformed[serial_as_text] PASSED [ 60%]
+tests/test_cert.py::test_correctly_signed_but_malformed[unknown_role] PASSED [ 63%]
+tests/test_cert.py::test_correctly_signed_but_malformed[role_as_bool] PASSED [ 65%]
+tests/test_cert.py::test_correctly_signed_but_malformed[role_as_text] PASSED [ 68%]
+tests/test_cert.py::test_correctly_signed_but_malformed[empty_model] PASSED [ 71%]
+tests/test_cert.py::test_correctly_signed_but_malformed[long_model] PASSED [ 73%]
+tests/test_cert.py::test_correctly_signed_but_malformed[short_sign_pk] PASSED [ 76%]
+tests/test_cert.py::test_correctly_signed_but_malformed[negative_time] PASSED [ 78%]
+tests/test_cert.py::test_correctly_signed_but_malformed[inverted_window] PASSED [ 81%]
+tests/test_cert.py::test_correctly_signed_but_malformed[cartridge_with_enc_pk] PASSED [ 84%]
+tests/test_cert.py::test_correctly_signed_but_malformed[console_without_enc_pk] PASSED [ 86%]
+tests/test_cert.py::test_correctly_signed_but_malformed[console_short_enc_pk] PASSED [ 89%]
+tests/test_cert.py::test_correctly_signed_but_malformed[tbs_not_a_map] PASSED [ 92%]
+tests/test_cert.py::test_correctly_signed_but_malformed[tbs_not_cbor] PASSED [ 94%]
+tests/test_cert.py::test_correctly_signed_but_malformed[tbs_trailing_bytes] PASSED [ 97%]
+tests/test_cert.py::test_correctly_signed_but_malformed[non_deterministic] PASSED [100%]
+
+====================== 38 passed, 18 deselected in 0.06s =======================
+Finished!
